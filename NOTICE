@@ -1,0 +1,36 @@
+Data Dictionary Collaboration Workbench
+Copyright (c) 2024
+
+This project includes software developed by third parties.
+
+Third Party Software:
+
+1. React (MIT License)
+   Copyright (c) Meta Platforms, Inc. and affiliates.
+   https://react.dev/
+
+2. TypeScript (Apache License 2.0)
+   Copyright (c) Microsoft Corporation.
+   https://www.typescriptlang.org/
+
+3. Vite (MIT License)
+   Copyright (c) Evan You.
+   https://vitejs.dev/
+
+4. Mantine (MIT License)
+   Copyright (c) Vitaly Rtishchev.
+   https://mantine.dev/
+
+5. Fastify (MIT License)
+   Copyright (c) Matteo Collina and Fastify contributors.
+   https://fastify.dev/
+
+6. PostgreSQL (PostgreSQL License)
+   Copyright (c) 1996-2024, PostgreSQL Global Development Group.
+   https://www.postgresql.org/
+
+7. pg (MIT License)
+   Copyright (c) 2010-2020 Brian Carlson.
+   https://github.com/brianc/node-postgres
+
+This project is provided "as is" without any warranties.
